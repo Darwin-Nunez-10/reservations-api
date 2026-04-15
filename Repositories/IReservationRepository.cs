@@ -6,4 +6,8 @@ public interface IReservationRepository
 {
   Task<Reservation> AddAsync(Reservation reservation);
   Task<List<Reservation>> GetByClassroomAndDateAsync(Guid classroomId, DateOnly date);
+  Task<bool> DeleteAsync(Guid Id); 
+
+  Task<List<Reservation>> GetByDateAsync(DateOnly date);
+
 }
